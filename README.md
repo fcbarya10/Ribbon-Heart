@@ -129,6 +129,7 @@ ribbon-heart/
 ├── assets/               # images used in this README
 ├── video/                # exported videos are saved here (not committed)
 ├── requirements.txt
+├── LICENSE
 └── README.md
 ```
 
@@ -136,3 +137,7 @@ ribbon-heart/
 
 - The messages the script prints in the terminal are in Turkish.
 - Exported videos go to the `video/` folder next to `python/`, which `.gitignore` keeps out of the repository.
+
+## License
+
+Released under the [MIT License](LICENSE). You're free to use, change and share this project, including in your own work, as long as you keep the copyright notice.
